@@ -59,16 +59,16 @@
           implementation 'androidx.viewpager:viewpager:1.0.0'
           implementation 'com.google.android.material:material:1.4.0'
           implementation 'com.github.bumptech.glide:glide:4.12.0'
-          //Optional ExoPlayer Libraries for Audio/Video Inbox Messages. Audio/Video messages will be dropped without these dependencies
-          implementation 'com.google.android.exoplayer:exoplayer:2.19.1'
-          implementation 'com.google.android.exoplayer:exoplayer-hls:2.19.1'
-          implementation 'com.google.android.exoplayer:exoplayer-ui:2.19.1'
+          //AndroidX Media3 Libraries for Audio/Video In-Apps and Inbox Messages. Audio/Video messages will be dropped without these dependencies
+          implementation 'androidx.media3:media3-exoplayer:1.4.0'
+          implementation 'androidx.media3:media3-exoplayer-hls:1.4.0'
+          implementation 'androidx.media3:media3-ui:1.4.0'
           // SUB-PROJECT DEPENDENCIES END 
   ```
   
-### Migrating from `Exoplayer` to `AndroidX Media3` (Optional)
+### Migrating from `Exoplayer` to `AndroidX Media3`
 
-Clevertap Cordova SDK supports `AndroidX Media3` from `v3.3.0+` to replace the deprecated `ExoPlayer` libraries. For migration change the following dependencies.
+Clevertap Cordova SDK supports `AndroidX Media3` from `v3.3.0+` to replace the deprecated `ExoPlayer` libraries. From `v6.0.0` (CleverTap Android SDK `v9.0.0`), `ExoPlayer` is no longer supported and `AndroidX Media3` is required. For migration change the following dependencies.
 
 |         Old Dependency | New Dependency      |
 |-----------------------:|:--------------------|

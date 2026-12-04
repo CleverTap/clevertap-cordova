@@ -4,13 +4,13 @@ import PackageDescription
 
 let package = Package(
     name: "clevertap-cordova",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "clevertap-cordova", targets: ["clevertap-cordova"])
     ],
     dependencies: [
         .package(url: "https://github.com/apache/cordova-ios.git", from: "8.0.0"),
-        .package(url: "https://github.com/CleverTap/clevertap-ios-sdk.git", exact: "7.9.0")
+        .package(url: "https://github.com/CleverTap/clevertap-ios-sdk.git", exact: "7.9.2")
     ],
     targets: [
         .target(

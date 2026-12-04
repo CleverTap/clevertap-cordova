@@ -19,8 +19,8 @@ To get started, sign up [here](https://clevertap.com/live-product-demo/).
 
 ## ✅ Supported Versions
 
-- [CleverTap Android SDK version 8.6.0](https://github.com/CleverTap/clevertap-android-sdk/releases/tag/corev8.6.0)
-- [CleverTap iOS SDK version 7.9.0](https://github.com/CleverTap/clevertap-ios-sdk/releases/tag/7.9.0)
+- [CleverTap Android SDK version 9.0.0](https://github.com/CleverTap/clevertap-android-sdk/releases/tag/corev9.0.0)
+- [CleverTap iOS SDK version 7.9.2](https://github.com/CleverTap/clevertap-ios-sdk/releases/tag/7.9.2)
 
 ## 🚀 Installation and Quick Start
 
